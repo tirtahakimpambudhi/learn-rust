@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/compound_type" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/condition_statment" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/constant" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/hello_world" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/operators" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/scalar_type" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/str_literal" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/testing" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/variable" vcs="Git" />
+  </component>
+</project>
